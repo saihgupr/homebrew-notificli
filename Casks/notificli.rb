@@ -10,8 +10,8 @@ cask "notificli" do
   app "NotifiCLI.app"
   binary "#{appdir}/NotifiCLI.app/Contents/MacOS/notificli", target: "notificli"
 
-  postflight do
-    system_command "xattr", args: ["-cr", "#{appdir}/NotifiCLI.app"]
+  postflight_steps do
+    run "xattr", args: ["-cr", "{{appdir}}/NotifiCLI.app"]
   end
 
   zap trash: "~/Library/Application Support/NotifiCLI"
