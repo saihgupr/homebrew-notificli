@@ -1,6 +1,6 @@
 cask "notificli" do
-  version "1.4.1"
-  sha256 "f115e07f8c1efa0239bb9af38f3960d74f8439d66aab57353c99b75444691214"
+  version "1.4.2"
+  sha256 "ddac2224c9f802da25777251b87135992f1299dd269d452335ef6377e70ab0a8"
 
   url "https://github.com/saihgupr/NotifiCLI/releases/download/v#{version}/NotifiCLI.dmg"
   name "NotifiCLI"
